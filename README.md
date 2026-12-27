@@ -26,3 +26,7 @@ https://github.com/user-attachments/assets/a274dcfd-35b4-40d9-aaf7-3585ea843c16
 ## ParkBotics System Overview
 
 <img width="512" height="174" alt="ParkBoticsSystemOverview" src="https://github.com/user-attachments/assets/82ee5964-39e6-44be-845b-c6c76c8f0687" />
+
+## App Store
+
+<img width="590" height="1278" alt="ParkBotics_AppStore" src="https://github.com/user-attachments/assets/852b40d4-0646-464a-9d16-23397a729d4f" />
