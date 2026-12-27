@@ -15,7 +15,14 @@ Raspberry Pi, Python, ultrasonic sensors, Firebase Firestore, Swift, SwiftUI, Co
 ## Run it
 Secret keys are not included. Add your own Firebase service-account key to `SensorCode/` and your own `GoogleService-Info.plist` to `SwiftUIApp/`.
 
-## Demo
+## Wait time prediction demo
 
 https://github.com/user-attachments/assets/a274dcfd-35b4-40d9-aaf7-3585ea843c16
 
+## Occupancy map demo
+
+<img width="1280" height="720" alt="ParkBoticsDemo" src="https://github.com/user-attachments/assets/eb7f7386-bdd2-426d-b2ce-509079c6903a" />
+
+## ParkBotics System Overview
+
+<img width="512" height="174" alt="ParkBoticsSystemOverview" src="https://github.com/user-attachments/assets/82ee5964-39e6-44be-845b-c6c76c8f0687" />
